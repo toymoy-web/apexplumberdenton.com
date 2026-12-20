@@ -25,7 +25,7 @@
 <link href="/img/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/img/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="image" fetchpriority="high" href="/img/photos/sewer-line-replacement-1.webp" imagesizes="100vw" imagesrcset="/img/photos/sewer-line-replacement-1-800.webp 800w, /img/photos/sewer-line-replacement-1.webp 1600w" rel="preload"/>
@@ -337,6 +337,26 @@
  }
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch10-viewport-polish">@media(max-width:900px){button[data-b10-menu]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-b10-menu]:has(.b10-menu-lines){position:relative}button[data-b10-menu] .b10-menu-lines{display:block!important;inline-size:22px;block-size:2px;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:currentColor;border-radius:2px;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}button[data-b10-menu]:has(.b10-menu-lines)::before,button[data-b10-menu]:has(.b10-menu-lines)::after{content:none!important}[data-b10-close]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}}</style>
+<style id="verified-mobile-menu-surface">@media(max-width:900px){button[data-b10-menu]:has(.b10-menu-lines){color:#fff;border-color:#64748b}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -376,13 +396,13 @@
 <div class="nav-actions">
 <a class="header-phone" href="tel:+13214639332">(321) 463-9332</a>
 <a class="btn" href="tel:+13214639332">Call 24/7</a>
-<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle"></button>
+<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle" data-b10-menu><span class="b10-menu-lines nav-menu-lines" aria-hidden="true"></span></button>
 </div>
 </div>
 </nav>
 </header>
 <div aria-label="Navigation menu" aria-modal="true" class="mob-drawer" hidden="" id="mob-drawer" role="dialog">
-<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close">✕</button>
+<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close" data-b10-close>✕</button>
 <ul role="list">
 <li><a href="/">Home</a></li>
 <li><span class="drawer-label">Top services</span></li>
@@ -415,6 +435,7 @@
 <nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/plumbing-services/">Plumbing Services</a></li><li><span aria-current="page">Sewer Line Replacement</span></li></ol></nav>
 <span class="tag">When repair is no longer enough</span>
 <h1 id="page-h1">Sewer Line Replacement in Denton, TX</h1>
+<p class="service-hero-intake">When you call, tell us which drains are affected and whether you have a camera inspection or repair report.</p>
 <p class="lede">Some sewer lines are past patching. A collapsed section, a lateral that sags for most of its length or decades-old pipe failing in several places all point to replacement. Sewer line replacement in Denton, TX swaps the whole private lateral, from the house to the city connection.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+13214639332">Talk through a replacement</a>
@@ -433,6 +454,13 @@
 <p>Repair makes sense when the camera shows one or two defects in otherwise sound pipe. Replacement makes sense when the defects are many, the pipe has lost its shape, or the line has sagged badly enough that waste pools along much of its length.</p>
 <p>A useful rule: if you are facing a third repair on the same line, price a replacement alongside it. For one-off defects, <a href="/sewer-line-repair/">smaller sewer repairs</a> are often enough.</p>
 </div>
+</section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+13214639332">Call (321) 463-9332</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-s1" aria-labelledby="leadsmart-intake-s1-title">
+<h2 id="leadsmart-intake-s1-title">Sewer line repair, replacement and trenchless methods</h2>
+<p>Describe any crack, collapse, belly or damaged joint found on inspection. A cast iron, clay or Orangeburg sewer line can raise different replacement questions. Ask whether a short repair, open excavation, trenchless pipe lining or pipe bursting fits the condition and access. Lining and replacement are not the same job.</p>
 </section>
 <section aria-labelledby="s2-h" class="block block-table">
 <div class="section-head">
@@ -517,7 +545,7 @@
 <h3 class="sidecard-h">Need sewer line replacement now?</h3>
 <p class="sidecard-copy">Calls are answered 24/7 and a plumber can be sent to your Denton address.</p>
 <a class="btn sidecard-btn" href="tel:+13214639332">Call (321) 463-9332</a>
-<ul class="sidecard-list"><li>plumbers.</li><li>Same-day visits when the schedule allows.</li><li>24/7 emergency line for Denton and Denton County.</li></ul>
+<ul class="sidecard-list"><li>plumbers.</li><li>Visits when the schedule allows.</li><li>24/7 emergency line for Denton and Denton County.</li></ul>
 <p class="sidecard-link">Related: <a href="/sewer-line-repair/">Sewer Line Repair</a></p>
 </aside>
 </div>
